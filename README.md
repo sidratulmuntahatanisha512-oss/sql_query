@@ -1,5 +1,4 @@
-# sql_query
-SQL practice, database design, and query development using MySQL.
+
 # SQL Practice & Database Projects
 
 A collection of SQL scripts and database exercises developed using **MySQL** and **MySQL Workbench** as part of my journey in Statistics, Data Science, and Database Management.
